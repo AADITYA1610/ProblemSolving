@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0185-department-top-three-salaries](https://github.com/AADITYA1610/ProblemSolving/tree/master/0185-department-top-three-salaries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/AADITYA1610/ProblemSolving/tree/master/1757-recyclable-and-low-fat-products) |
 ## Tree
 |  |
