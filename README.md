@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/AADITYA1610/ProblemSolving/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/AADITYA1610/ProblemSolving/tree/master/0068-text-justification) |
 | [0075-sort-colors](https://github.com/AADITYA1610/ProblemSolving/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/AADITYA1610/ProblemSolving/tree/master/0189-rotate-array) |
 | [0835-image-overlap](https://github.com/AADITYA1610/ProblemSolving/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/AADITYA1610/ProblemSolving/tree/master/1260-shift-2d-grid) |
 | [1732-find-the-highest-altitude](https://github.com/AADITYA1610/ProblemSolving/tree/master/1732-find-the-highest-altitude) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/AADITYA1610/ProblemSolving/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/AADITYA1610/ProblemSolving/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/AADITYA1610/ProblemSolving/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/AADITYA1610/ProblemSolving/tree/master/0189-rotate-array) |
 | [0836-rectangle-overlap](https://github.com/AADITYA1610/ProblemSolving/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/AADITYA1610/ProblemSolving/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/AADITYA1610/ProblemSolving/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/AADITYA1610/ProblemSolving/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/AADITYA1610/ProblemSolving/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/AADITYA1610/ProblemSolving/tree/master/0189-rotate-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/AADITYA1610/ProblemSolving/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Greedy
