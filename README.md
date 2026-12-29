@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/AADITYA1610/ProblemSolving/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0045-jump-game-ii) |
 | [0051-n-queens](https://github.com/AADITYA1610/ProblemSolving/tree/master/0051-n-queens) |
+| [0059-spiral-matrix-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0059-spiral-matrix-ii) |
 | [0835-image-overlap](https://github.com/AADITYA1610/ProblemSolving/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/AADITYA1610/ProblemSolving/tree/master/1260-shift-2d-grid) |
 | [1732-find-the-highest-altitude](https://github.com/AADITYA1610/ProblemSolving/tree/master/1732-find-the-highest-altitude) |
@@ -183,11 +184,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0059-spiral-matrix-ii) |
 | [0835-image-overlap](https://github.com/AADITYA1610/ProblemSolving/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/AADITYA1610/ProblemSolving/tree/master/1260-shift-2d-grid) |
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0059-spiral-matrix-ii) |
 | [1260-shift-2d-grid](https://github.com/AADITYA1610/ProblemSolving/tree/master/1260-shift-2d-grid) |
 ## Segment Tree
 |  |
