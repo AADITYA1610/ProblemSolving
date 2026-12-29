@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0045-jump-game-ii) |
 | [0051-n-queens](https://github.com/AADITYA1610/ProblemSolving/tree/master/0051-n-queens) |
 | [0059-spiral-matrix-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0059-spiral-matrix-ii) |
+| [0066-plus-one](https://github.com/AADITYA1610/ProblemSolving/tree/master/0066-plus-one) |
 | [0835-image-overlap](https://github.com/AADITYA1610/ProblemSolving/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/AADITYA1610/ProblemSolving/tree/master/1260-shift-2d-grid) |
 | [1732-find-the-highest-altitude](https://github.com/AADITYA1610/ProblemSolving/tree/master/1732-find-the-highest-altitude) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/AADITYA1610/ProblemSolving/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/AADITYA1610/ProblemSolving/tree/master/0013-roman-to-integer) |
 | [0060-permutation-sequence](https://github.com/AADITYA1610/ProblemSolving/tree/master/0060-permutation-sequence) |
+| [0066-plus-one](https://github.com/AADITYA1610/ProblemSolving/tree/master/0066-plus-one) |
 | [0836-rectangle-overlap](https://github.com/AADITYA1610/ProblemSolving/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/AADITYA1610/ProblemSolving/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
