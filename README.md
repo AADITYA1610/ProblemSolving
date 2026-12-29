@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/AADITYA1610/ProblemSolving/tree/master/0115-distinct-subsequences) |
 | [0940-distinct-subsequences-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0940-distinct-subsequences-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/AADITYA1610/ProblemSolving/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AADITYA1610/ProblemSolving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2262-total-appeal-of-a-string](https://github.com/AADITYA1610/ProblemSolving/tree/master/2262-total-appeal-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
