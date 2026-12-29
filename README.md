@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/AADITYA1610/ProblemSolving/tree/master/0004-median-of-two-sorted-arrays) |
+| [0069-sqrtx](https://github.com/AADITYA1610/ProblemSolving/tree/master/0069-sqrtx) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/AADITYA1610/ProblemSolving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/AADITYA1610/ProblemSolving/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Divide and Conquer
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/AADITYA1610/ProblemSolving/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/AADITYA1610/ProblemSolving/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/AADITYA1610/ProblemSolving/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/AADITYA1610/ProblemSolving/tree/master/0069-sqrtx) |
 | [0836-rectangle-overlap](https://github.com/AADITYA1610/ProblemSolving/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/AADITYA1610/ProblemSolving/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
@@ -244,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/AADITYA1610/ProblemSolving/tree/master/0067-add-binary) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/AADITYA1610/ProblemSolving/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
