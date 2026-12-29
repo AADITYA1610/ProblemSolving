@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/AADITYA1610/ProblemSolving/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/AADITYA1610/ProblemSolving/tree/master/0068-text-justification) |
+| [0075-sort-colors](https://github.com/AADITYA1610/ProblemSolving/tree/master/0075-sort-colors) |
 | [0835-image-overlap](https://github.com/AADITYA1610/ProblemSolving/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/AADITYA1610/ProblemSolving/tree/master/1260-shift-2d-grid) |
 | [1732-find-the-highest-altitude](https://github.com/AADITYA1610/ProblemSolving/tree/master/1732-find-the-highest-altitude) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/AADITYA1610/ProblemSolving/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/AADITYA1610/ProblemSolving/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/AADITYA1610/ProblemSolving/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/AADITYA1610/ProblemSolving/tree/master/0075-sort-colors) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/AADITYA1610/ProblemSolving/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Greedy
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/AADITYA1610/ProblemSolving/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/AADITYA1610/ProblemSolving/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/AADITYA1610/ProblemSolving/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/AADITYA1610/ProblemSolving/tree/master/0075-sort-colors) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/AADITYA1610/ProblemSolving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/AADITYA1610/ProblemSolving/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
@@ -256,4 +259,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/AADITYA1610/ProblemSolving/tree/master/0069-sqrtx) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AADITYA1610/ProblemSolving/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AADITYA1610/ProblemSolving/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
