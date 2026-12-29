@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2262-total-appeal-of-a-string](https://github.com/AADITYA1610/ProblemSolving/tree/master/2262-total-appeal-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AADITYA1610/ProblemSolving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2262-total-appeal-of-a-string](https://github.com/AADITYA1610/ProblemSolving/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AADITYA1610/ProblemSolving/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AADITYA1610/ProblemSolving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0045-jump-game-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AADITYA1610/ProblemSolving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/AADITYA1610/ProblemSolving/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/3691-maximum-total-subarray-value-ii) |
 ## Heap (Priority Queue)
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/AADITYA1610/ProblemSolving/tree/master/0075-sort-colors) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/AADITYA1610/ProblemSolving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AADITYA1610/ProblemSolving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/AADITYA1610/ProblemSolving/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Trie
 |  |
@@ -292,4 +296,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/AADITYA1610/ProblemSolving/tree/master/0319-bulb-switcher) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AADITYA1610/ProblemSolving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
