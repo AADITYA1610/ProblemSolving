@@ -184,14 +184,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/AADITYA1610/ProblemSolving/tree/master/0100-same-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AADITYA1610/ProblemSolving/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/AADITYA1610/ProblemSolving/tree/master/0100-same-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AADITYA1610/ProblemSolving/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/AADITYA1610/ProblemSolving/tree/master/0100-same-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AADITYA1610/ProblemSolving/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Enumeration
 |  |
@@ -267,4 +270,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/AADITYA1610/ProblemSolving/tree/master/0075-sort-colors) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/AADITYA1610/ProblemSolving/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
