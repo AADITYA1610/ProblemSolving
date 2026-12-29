@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/AADITYA1610/ProblemSolving/tree/master/0115-distinct-subsequences) |
 | [0940-distinct-subsequences-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0940-distinct-subsequences-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [2262-total-appeal-of-a-string](https://github.com/AADITYA1610/ProblemSolving/tree/master/2262-total-appeal-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Dynamic Programming
 |  |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/AADITYA1610/ProblemSolving/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0940-distinct-subsequences-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0940-distinct-subsequences-ii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/AADITYA1610/ProblemSolving/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2262-total-appeal-of-a-string](https://github.com/AADITYA1610/ProblemSolving/tree/master/2262-total-appeal-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/AADITYA1610/ProblemSolving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/AADITYA1610/ProblemSolving/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0076-minimum-window-substring](https://github.com/AADITYA1610/ProblemSolving/tree/master/0076-minimum-window-substring) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [2262-total-appeal-of-a-string](https://github.com/AADITYA1610/ProblemSolving/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AADITYA1610/ProblemSolving/tree/master/3483-unique-3-digit-even-numbers) |
 ## Two Pointers
 |  |
