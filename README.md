@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/AADITYA1610/ProblemSolving/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/AADITYA1610/ProblemSolving/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0045-jump-game-ii) |
+| [0051-n-queens](https://github.com/AADITYA1610/ProblemSolving/tree/master/0051-n-queens) |
 | [0835-image-overlap](https://github.com/AADITYA1610/ProblemSolving/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/AADITYA1610/ProblemSolving/tree/master/1260-shift-2d-grid) |
 | [1732-find-the-highest-altitude](https://github.com/AADITYA1610/ProblemSolving/tree/master/1732-find-the-highest-altitude) |
@@ -218,4 +219,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/AADITYA1610/ProblemSolving/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0051-n-queens](https://github.com/AADITYA1610/ProblemSolving/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/AADITYA1610/ProblemSolving/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
