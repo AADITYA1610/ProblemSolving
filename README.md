@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/AADITYA1610/ProblemSolving/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/AADITYA1610/ProblemSolving/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/AADITYA1610/ProblemSolving/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/AADITYA1610/ProblemSolving/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/AADITYA1610/ProblemSolving/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/AADITYA1610/ProblemSolving/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
@@ -282,4 +283,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/AADITYA1610/ProblemSolving/tree/master/0100-same-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AADITYA1610/ProblemSolving/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
