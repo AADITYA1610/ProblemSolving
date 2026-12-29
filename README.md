@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/AADITYA1610/ProblemSolving/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/AADITYA1610/ProblemSolving/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/AADITYA1610/ProblemSolving/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/AADITYA1610/ProblemSolving/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/AADITYA1610/ProblemSolving/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/AADITYA1610/ProblemSolving/tree/master/0045-jump-game-ii) |
 | [0051-n-queens](https://github.com/AADITYA1610/ProblemSolving/tree/master/0051-n-queens) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/AADITYA1610/ProblemSolving/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/AADITYA1610/ProblemSolving/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/AADITYA1610/ProblemSolving/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/AADITYA1610/ProblemSolving/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/AADITYA1610/ProblemSolving/tree/master/0042-trapping-rain-water) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/AADITYA1610/ProblemSolving/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/AADITYA1610/ProblemSolving/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/AADITYA1610/ProblemSolving/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/AADITYA1610/ProblemSolving/tree/master/0018-4sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/AADITYA1610/ProblemSolving/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/AADITYA1610/ProblemSolving/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/AADITYA1610/ProblemSolving/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
